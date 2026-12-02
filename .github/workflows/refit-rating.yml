@@ -1,0 +1,27 @@
+# Refits the Tour Advisor Rating every day and writes it to Supabase.
+# Also keeps the free Supabase project from pausing: it pauses after a week
+# without activity, and this touches it daily.
+name: Refit Tour Advisor Rating
+
+on:
+  schedule:
+    - cron: "23 7 * * *"     # daily, 07:23 UTC
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  refit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r ratings/requirements.txt
+      - run: python ratings/refit.py --supabase
+        env:
+          SUPABASE_URL: https://johrybxzidajriziuyyw.supabase.co
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
