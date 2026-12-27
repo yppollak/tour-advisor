@@ -213,7 +213,8 @@ th[data-tip],.eyebrow[data-tip]{text-decoration:underline dotted var(--line-stro
   box-shadow:0 6px 24px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .12s;display:none}
 #tip.on{opacity:1;display:block}
 #tip b{display:block;font-family:var(--display);font-size:14px;letter-spacing:.02em;margin-bottom:3px}
-#tip .tb{padding-left:2px;font-variant-numeric:tabular-nums}
+#tip .tb{padding-left:2px;margin-top:4px;font-variant-numeric:tabular-nums}
+#tip strong{font-weight:700;color:inherit}
 #tip .tsum{margin-top:5px;padding-top:5px;border-top:1px solid rgba(255,255,255,.22);font-weight:600}
 /* The three round selectors are the widest thing in the row and the least read;
    trimming them is what lets the whole table fit without sideways scrolling. */
@@ -323,7 +324,22 @@ main{max-width:var(--page);margin:0 auto;padding:16px 20px 60px}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
 .toolbar label{display:flex;align-items:center;gap:6px;font-size:13px}
 .toolbar select,.toolbar input[type=text],.toolbar input[type=search]{padding:5px 8px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface)}
-.toolbar .count{margin-left:auto;font-size:12px;color:var(--muted)}
+.toolbar .count{font-size:12px;color:var(--muted)}
+.toolbar .minor{margin-left:auto;display:flex;gap:12px;align-items:center}
+.toolbar .minor .chk{font-size:12px;color:var(--muted);gap:4px}
+.toolbar .minor .chk input{width:13px;height:13px;margin:0}
+/* Details: Score and the result columns, closed by default */
+#plannerTbl:not(.details) .det{display:none}
+#plannerTbl .dettog{width:1%;padding-left:4px;padding-right:4px;white-space:nowrap}
+#detToggle{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);background:var(--surface);
+  color:var(--muted);border-radius:999px;padding:3px 10px 3px 11px;font:inherit;font-size:11px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+#detToggle:hover{color:var(--ink);border-color:var(--ink)}
+#detToggle i{width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s ease}
+#plannerTbl.details #detToggle i{transform:rotate(135deg)}
+#plannerTbl.details #detToggle{color:var(--ink)}
+#plannerTbl.details.det-anim .det{animation:detIn .22s ease-out both}
+@keyframes detIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#plannerTbl.details.det-anim .det{animation:none}#detToggle i{transition:none}}
 /* multi-select filter: a summary that opens a list of checkboxes */
 .multi{position:relative;font-size:13px}
 .multi>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:5px 10px;
