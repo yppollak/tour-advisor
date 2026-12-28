@@ -458,3 +458,32 @@ body.no-player .strip,body.no-player .strip-note,body.no-player .tabs,body.no-pl
 .gbtn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);cursor:pointer;font-weight:500;font-size:14px}
 .gbtn:hover{background:var(--surface-2)}
 .signin .msg{margin-top:12px}
+/* Plan: every tournament can be checked in place */
+.planlist li.ev{cursor:pointer;border-radius:6px}
+.planlist li.ev:hover,.planlist li.ev:focus-visible{background:var(--surface-2);outline:none}
+.planlist .pdraw{grid-column:2/-1;display:block;font-size:12px;color:var(--muted);margin-top:-6px}
+.planlist .pdraw b{color:var(--ink);font-weight:600}
+#evpop{position:fixed;z-index:210;width:360px;max-width:calc(100vw - 16px);background:var(--surface);color:var(--ink);
+  border:1px solid var(--line-strong);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:10px 12px;font-size:12.5px}
+#evpop.pinned{border-color:var(--ink)}
+#evpop .evh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+#evpop .evh b{display:block;font-size:13.5px}
+#evpop .evh span{color:var(--muted);font-size:12px}
+#evpop .evb{display:flex;gap:4px;flex:none}
+#evpop .evb button{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:999px;font:inherit;font-size:11px;padding:2px 9px;cursor:pointer}
+#evpop.pinned [data-pin]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+#evpop .evmeta{margin:6px 0 4px;color:var(--muted)}
+#evpop .evyou{margin:4px 0 6px;padding:5px 8px;border-radius:6px;background:var(--surface-2)}
+#evpop .evna{margin:8px 0 2px;color:var(--muted)}
+#evpop .evscroll{max-height:320px;overflow:auto;margin:0 -4px}
+#evpop .evt{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#evpop .evt td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#evpop .evt td{padding:3px 4px;border-bottom:1px solid var(--line)}
+#evpop .evt td.n{color:var(--muted);width:2.4em}
+#evpop .evt td.c{color:var(--muted);width:3em}
+#evpop .evt td.r{text-align:right;width:3.6em}
+#evpop .evt tr.me td{background:var(--yes-soft);font-weight:600}
+#evpop .evt tr.cut td{border-bottom:1px dashed var(--ink);color:var(--muted);font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding-top:8px}
+#evpop .ft{font-style:normal;font-size:10px;margin-left:5px;padding:0 4px;border-radius:3px;background:var(--surface-2);color:var(--muted)}
+.planlist .pw{grid-column:2/-1;font-size:12px;color:var(--muted);margin-top:-2px}
+.planlist .pw b{color:var(--ink)}
