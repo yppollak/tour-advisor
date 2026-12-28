@@ -496,3 +496,14 @@ table.resq tr.ev{cursor:pointer}
 table.resq tr.ev:hover td{background:var(--surface-2)}
 table.resq tr.unlikely td b{color:var(--muted);font-weight:500}
 table.resq label.yn{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+/* The "who entered" square next to a tournament name */
+.drawzone{display:inline-flex;align-items:center;padding:6px 8px;margin:-6px -4px;vertical-align:middle;cursor:pointer}
+.drawbtn{width:18px;height:18px;padding:0;border:1px solid var(--line-strong);border-radius:4px;background:var(--surface);cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center}
+.drawbtn i{width:8px;height:8px;background:
+  linear-gradient(currentColor,currentColor) 0 0/8px 1.5px no-repeat,
+  linear-gradient(currentColor,currentColor) 0 3.25px/8px 1.5px no-repeat,
+  linear-gradient(currentColor,currentColor) 0 6.5px/8px 1.5px no-repeat;color:var(--muted)}
+.drawzone:hover .drawbtn{border-color:var(--ink)}
+.drawzone:hover .drawbtn i{color:var(--ink)}
+table.resq th.dc,table.resq td.dc{width:1%;text-align:center;white-space:nowrap}
