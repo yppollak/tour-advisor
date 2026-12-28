@@ -487,3 +487,12 @@ body.no-player .strip,body.no-player .strip-note,body.no-player .tabs,body.no-pl
 #evpop .ft{font-style:normal;font-size:10px;margin-left:5px;padding:0 4px;border-radius:3px;background:var(--surface-2);color:var(--muted)}
 .planlist .pw{grid-column:2/-1;font-size:12px;color:var(--muted);margin-top:-2px}
 .planlist .pw b{color:var(--ink)}
+/* Plan: reserve questions */
+table.resq{min-width:0;width:100%;margin:8px 0 4px;font-size:13px}
+table.resq th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:4px 8px;border-bottom:1px solid var(--line-strong)}
+table.resq td{padding:7px 8px;vertical-align:top}
+table.resq td .rd{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+table.resq tr.ev{cursor:pointer}
+table.resq tr.ev:hover td{background:var(--surface-2)}
+table.resq tr.unlikely td b{color:var(--muted);font-weight:500}
+table.resq label.yn{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
