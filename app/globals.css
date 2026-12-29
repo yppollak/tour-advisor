@@ -533,3 +533,19 @@ table.resq th.dc,table.resq td.dc{width:1%;text-align:center;white-space:nowrap}
 #planMinCat .mhint{font-size:12px;color:var(--muted);margin:0 0 8px}
 #planMinCat .mcrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 0;font-size:13px}
 #planMinCat .mcrow select{padding:3px 6px;border:1px solid var(--line-strong);border-radius:5px;background:var(--surface)}
+/* Plan: My plan, outcome line, entry question (29 Dec) */
+.plan1{margin-top:16px}
+.plancol.mine{border-style:dashed}
+.plancol.mine:has(.planlist){border-style:solid;border-color:var(--line-strong)}
+.mpb{font-weight:600;font-size:10.5px;line-height:1;padding:3px 7px;margin-left:4px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--muted);cursor:pointer;vertical-align:1px;white-space:nowrap}
+.mpb:hover{border-color:var(--brand);color:var(--brand)}
+.mpb.in{background:var(--brand-soft);border-color:var(--brand-line);color:var(--brand)}
+.mpb.rm{padding:3px 6px}
+.mptools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.mptools select{max-width:360px;padding:5px 8px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);font-size:13px}
+.btn.ghost{background:transparent;border-color:transparent;color:var(--muted)}
+.scn b{color:var(--ink)}
+.yn2{display:inline-flex;border:1px solid var(--line-strong);border-radius:6px;overflow:hidden}
+.yn2 button{font-weight:600;font-size:12px;line-height:1;padding:5px 11px;border:0;background:var(--surface);color:var(--muted);cursor:pointer}
+.yn2 button+button{border-left:1px solid var(--line-strong)}
+.yn2 button.on{background:var(--brand);color:var(--brand-ink)}
