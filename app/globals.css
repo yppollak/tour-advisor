@@ -549,3 +549,28 @@ table.resq th.dc,table.resq td.dc{width:1%;text-align:center;white-space:nowrap}
 .yn2 button{font-weight:600;font-size:12px;line-height:1;padding:5px 11px;border:0;background:var(--surface);color:var(--muted);cursor:pointer}
 .yn2 button+button{border-left:1px solid var(--line-strong)}
 .yn2 button.on{background:var(--brand);color:var(--brand-ink)}
+/* Plan: several My plans and the comparison (29 Dec) */
+.mpchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 10px}
+.mpchip{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:500;padding:4px 10px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.mpchip span{font-size:11px;color:var(--muted)}
+.mpchip.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.mpchip.on span{color:inherit;opacity:.8}
+.mpchip.new{border-style:dashed;color:var(--muted)}
+.mpchip input{margin:0}
+.mpname{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.mpname input{flex:1 1 180px;max-width:280px;padding:5px 8px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);font-size:13px;font-weight:600;color:var(--ink)}
+.mpname #mpCmp{margin-left:auto}
+.plancol.cmp{margin-top:16px}
+.cmpdiff{display:inline-flex;gap:6px;align-items:center;font-size:12.5px;color:var(--muted);margin-left:10px;cursor:pointer}
+table.cmpt{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+table.cmpt th{text-align:left;font-size:12px;padding:8px 10px;border-bottom:1px solid var(--line-strong);vertical-align:bottom}
+table.cmpt th.wk,table.cmpt td.wk{width:86px;color:var(--muted);font-size:12px;white-space:nowrap}
+.cmph{font-weight:400;color:var(--muted);margin-top:3px}
+.cmph b{color:var(--ink);font-size:15px}
+table.cmpt td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmpt tr.diff td{background:var(--brand-soft)}
+table.cmpt tr.diff td.wk{color:var(--brand);font-weight:600}
+.cmpev{cursor:pointer;line-height:1.35}
+.cmpev+.cmpev{margin-top:6px}
+.cmpev b{font-weight:600;font-size:13px}
+.cmpev span:not(.drawzone){display:block;font-size:12px;color:var(--muted)}
